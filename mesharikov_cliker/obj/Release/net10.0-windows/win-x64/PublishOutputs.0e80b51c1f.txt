@@ -1,0 +1,2 @@
+C:\Users\PERFECT PC\source\repos\mesharikov_cliker\mesharikov_cliker\bin\Release\net10.0-windows\publish\win-x64\mesharikov_cliker.pdb
+C:\Users\PERFECT PC\source\repos\mesharikov_cliker\mesharikov_cliker\bin\Release\net10.0-windows\publish\win-x64\mesharikov_cliker.exe

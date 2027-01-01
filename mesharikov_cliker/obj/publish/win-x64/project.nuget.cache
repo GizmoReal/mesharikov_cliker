@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "vkbdS3QYVVY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PERFECT PC\\source\\repos\\mesharikov_cliker\\mesharikov_cliker\\mesharikov_cliker.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PERFECT PC\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\PERFECT PC\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.16\\microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\PERFECT PC\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.16\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\PERFECT PC\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
